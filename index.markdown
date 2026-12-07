@@ -8,7 +8,7 @@ layout: home
 
 ## Resources for Seekers
 
-- **[The Life Instrumental](/blog)**: A blog focusing on Confederation philsophy, especially classic messages before contact with Ra
+- **[The Life Instrumental](/blog)**: A blog focusing on Confederation philosophy, especially classic messages before contact with Ra
 - **[SMCE Forum](https://forum.socialmemorycomplex.earth)**: an invite-only community for studying and applying the Law of One as a means to forming community
 - **[_(inaudible)_ podcast](https://inaudible.show)**: A podcast about the applying the Law of One to our lives
 - **[Orbiter](https://orbiter.socialmemorycomplex.earth)**: a video chat app for timed group meditations online, following the way Carla Rueckert ran meditations at L/L Research headquarters (in alpha testing currently)
