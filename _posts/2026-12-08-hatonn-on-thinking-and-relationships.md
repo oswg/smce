@@ -36,4 +36,4 @@ I have added emphasis to one of the paragraphs because I think it articulates an
 > 
 > But why, my friends, then, is it so very, very difficult, why have we used so many, many words expressing in your language a direction, a technique that is unreachable? We say, “Know yourself,” and yet do you follow our instructions.
 
-\- [Hatonn via Unknown: September 2, 1980]()
+\- [Hatonn via Unknown: September 2, 1980](https://www.llresearch.org/channeling/1980/0902)
