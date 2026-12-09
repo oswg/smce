@@ -1,15 +1,17 @@
 ---
-title: "Friendly Advice for Seekers, courtesy of Hatonn and Auxhall"
+title: "Friendly Advice for Seekers, Courtesy of Hatonn and Auxhall"
 layout: post
 date: 2026-12-10
 categories:
   - Author/Jeremy
 ---
-The excerpt from yesterday was very tight, self-contained, and touching, but it was surrounded by other remarks that set the agenda of the contact. I wanted to share two excerpts that fit well together and which constitute advice for seekers: meditate on and follow your desire. It's not much more complicated than that, though one can make it as complicated as they like.
+{% include youtube.html id="ofYmyOj52qo" title="Friendly Advice for Seekers, Courtesy of Hatonn and Auxhall" %}
 
-And of course there are other elements to mention: others are the Creator, we are never alone, the seeking begets transformation (something I will get into in more detail [in a few years](https://www.llresearch.org/channeling/1983/0501)), and the inherently self-referential nature of love in the cosmic sense. But all of that only starts to make real sense once you are seeking. And you cannot seek what you cannot conceive of in your mind. Meditation, once again, provides the _ground_ for imagination such that one can aspire to transformation, to a self that one does not know oneself to be. 
+The excerpt from yesterday was very tight, self-contained, and touching, but it was surrounded by other remarks that set the agenda of the contact. I wanted to share two excerpts that fit well together and which constitute advice for seekers: meditate on and follow your desire. It's not much more complicated than that, though one can make it as complicated as one likes.
 
 <!-- more -->
+
+And of course there are other elements to mention: others are the Creator, we are never alone, the seeking begets transformation (something I will get into in more detail [in a few years](https://www.llresearch.org/channeling/1983/0501)), and the inherently self-referential nature of love in the cosmic sense. But all of that only starts to make real sense once you are seeking. And you cannot seek what you cannot conceive of in your mind. Meditation, once again, provides the _ground_ for imagination such that one can aspire to transformation, to a self that one does not know oneself to be. 
 
 It was confusing to me that those of Auxhall mentioned "a second method," and I've tried to digest it for you best as I can. Give it your own shot, though. Maybe I missed something. In fact, I'm sure I did. I never re-read any transcript taking the exact same point away each time.
 
