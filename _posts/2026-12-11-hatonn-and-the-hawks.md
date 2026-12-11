@@ -14,7 +14,8 @@ In the meantime, remember those of Ra talking about the hawk as a subjectively s
 
 In light of the hawk's value in the material we hold dear, I thought I'd share this mention of hawks mere months before Ra makes first contact. I think it's particularly interesting that it was _mating_ hawks, given the role that sexual energy transfer plays in Carla's service as instrument. If this isn't a obvious symbol of something in the offing, fellow seekers, I don't know what is! I'll probably come back to the larger message of the session in a few days, including the pithy yet valuable guidance that Don brought through that day.
 
-> We would at this time ask if there are any questions which we might attempt to answer through this instrument. Are there any questions?
+> **Hatonn**: We would at this time ask if there are any questions which we might attempt to answer through this instrument. Are there any questions?
+>
 > **Carla**: Yes, Hatonn, I would like to know the significance of the two hawks that we saw this morning.
 >
 > **I am Hatonn**, and would answer you, my sister, by saying that these particular hawks are as emissaries of the divine Being from which we also are sprung. And these particular emissaries were sent to wish you well and to communicate the blessings upon your new center and residence and the efforts which you shall make in this new location as emissaries yourselves of this divine Being as the One from which we all originate.
